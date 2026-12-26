@@ -1,0 +1,32 @@
+{
+  "name": "devpilot",
+  "version": "0.1.0",
+  "description": "A cross-project environment and workspace manager CLI",
+  "type": "module",
+  "bin": {
+    "devpilot": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "node --test tests/*.test.js",
+    "check": "npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.4",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cli",
+    "developer-tools",
+    "workspace",
+    "environment",
+    "nodejs"
+  ]
+}
